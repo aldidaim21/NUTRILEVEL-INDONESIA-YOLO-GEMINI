@@ -1,0 +1,110 @@
+file,split,group,gt_product,gt_category,source,url,situs,kb_record,label_nama,gula_per_100ml,kategori_dari,waktu
+known_C1000_01.jpg,val,known,you_c1000_orange_140,C,webcam (kemasan baru),,,,,,,
+known_C1000_02.jpg,val,known,you_c1000_orange_140,C,webcam (kemasan baru),,,,,,,
+known_C1000_03.jpg,test,known,you_c1000_orange_140,C,webcam (kemasan baru),,,,,,,
+known_C1000_04.jpg,test,known,you_c1000_orange_140,C,webcam (kemasan baru),,,,,,,
+known_C1000_05.jpg,test,known,you_c1000_orange_140,C,webcam (kemasan baru),,,,,,,
+known_Coca_Cola_01.jpg,val,known,coca_cola_250,D,webcam (kemasan baru),,,,,,,
+known_Coca_Cola_02.jpg,val,known,coca_cola_250,D,webcam (kemasan baru),,,,,,,
+known_Coca_Cola_03.jpg,test,known,coca_cola_250,D,webcam (kemasan baru),,,,,,,
+known_Coca_Cola_04.jpg,test,known,coca_cola_250,D,webcam (kemasan baru),,,,,,,
+known_Coca_Cola_05.jpg,test,known,coca_cola_250,D,webcam (kemasan baru),,,,,,,
+known_Milo_01.jpg,val,known,milo_180,C,webcam (kemasan baru),,,,,,,
+known_Milo_02.jpg,val,known,milo_180,C,webcam (kemasan baru),,,,,,,
+known_Milo_03.jpg,test,known,milo_180,C,webcam (kemasan baru),,,,,,,
+known_Milo_04.jpg,test,known,milo_180,C,webcam (kemasan baru),,,,,,,
+known_Milo_05.jpg,test,known,milo_180,C,webcam (kemasan baru),,,,,,,
+known_Nipis_Madu_01.jpg,val,known,nipis_madu_330,C,webcam (kemasan baru),,,,,,,
+known_Nipis_Madu_02.jpg,val,known,nipis_madu_330,C,webcam (kemasan baru),,,,,,,
+known_Nipis_Madu_03.jpg,test,known,nipis_madu_330,C,webcam (kemasan baru),,,,,,,
+known_Nipis_Madu_04.jpg,test,known,nipis_madu_330,C,webcam (kemasan baru),,,,,,,
+known_Nipis_Madu_05.jpg,test,known,nipis_madu_330,C,webcam (kemasan baru),,,,,,,
+known_Pocari_Sweat_01.jpg,val,known,ion_water_350,B,webcam (kemasan baru),,,,,,,
+known_Pocari_Sweat_02.jpg,val,known,ion_water_350,B,webcam (kemasan baru),,,,,,,
+known_Pocari_Sweat_03.jpg,test,known,ion_water_350,B,webcam (kemasan baru),,,,,,,
+known_Pocari_Sweat_04.jpg,test,known,ion_water_350,B,webcam (kemasan baru),,,,,,,
+known_Pocari_Sweat_05.jpg,test,known,ion_water_350,B,webcam (kemasan baru),,,,,,,
+known_Teh_Kotak_01.jpg,val,known,teh_kotak_300,C,webcam (kemasan baru),,,,,,,
+known_Teh_Kotak_02.jpg,val,known,teh_kotak_300,C,webcam (kemasan baru),,,,,,,
+known_Teh_Kotak_03.jpg,test,known,teh_kotak_300,C,webcam (kemasan baru),,,,,,,
+known_Teh_Kotak_04.jpg,test,known,teh_kotak_300,C,webcam (kemasan baru),,,,,,,
+known_Teh_Kotak_05.jpg,test,known,teh_kotak_300,C,webcam (kemasan baru),,,,,,,
+known_Teh_Pucuk_01.jpg,val,known,teh_pucuk_harum_350,C,webcam (kemasan baru),,,,,,,
+known_Teh_Pucuk_02.jpg,val,known,teh_pucuk_harum_350,C,webcam (kemasan baru),,,,,,,
+known_Teh_Pucuk_03.jpg,test,known,teh_pucuk_harum_350,C,webcam (kemasan baru),,,,,,,
+known_Teh_Pucuk_04.jpg,test,known,teh_pucuk_harum_350,C,webcam (kemasan baru),,,,,,,
+known_Teh_Pucuk_05.jpg,test,known,teh_pucuk_harum_350,C,webcam (kemasan baru),,,,,,,
+known_Teh_Pucuk_Lass_Sugar_01.jpg,val,known,teh_pucuk_less_sugar_350,B,webcam (kemasan baru),,,,,,,
+known_Teh_Pucuk_Lass_Sugar_02.jpg,val,known,teh_pucuk_less_sugar_350,B,webcam (kemasan baru),,,,,,,
+known_Teh_Pucuk_Lass_Sugar_03.jpg,test,known,teh_pucuk_less_sugar_350,B,webcam (kemasan baru),,,,,,,
+known_Teh_Pucuk_Lass_Sugar_04.jpg,test,known,teh_pucuk_less_sugar_350,B,webcam (kemasan baru),,,,,,,
+known_Teh_Pucuk_Lass_Sugar_05.jpg,test,known,teh_pucuk_less_sugar_350,B,webcam (kemasan baru),,,,,,,
+known_Ultra_Milk_FC_01.jpg,val,known,ultra_milk_fc_200,B,webcam (kemasan baru),,,,,,,
+known_Ultra_Milk_FC_02.jpg,val,known,ultra_milk_fc_200,B,webcam (kemasan baru),,,,,,,
+known_Ultra_Milk_FC_03.jpg,test,known,ultra_milk_fc_200,B,webcam (kemasan baru),,,,,,,
+known_Ultra_Milk_FC_04.jpg,test,known,ultra_milk_fc_200,B,webcam (kemasan baru),,,,,,,
+known_Ultra_Milk_FC_05.jpg,test,known,ultra_milk_fc_200,B,webcam (kemasan baru),,,,,,,
+unseen_sprite_s1_1.jpg,val,unseen,sprite_250ml,B,webcam sesi 1,,,Sprite Soft Drink 250Ml,Sprite 250ml,4.8,label kemasan,2026-12-12T18:50:22
+unseen_sprite_s1_2.jpg,val,unseen,sprite_250ml,B,webcam sesi 1,,,Sprite Soft Drink 250Ml,Sprite 250ml,4.8,label kemasan,2026-12-12T18:50:27
+unseen_fanta_s1_1.jpg,val,unseen,fanta_390_ml,B,webcam sesi 1,,,Fanta Soft Drink Strawberry 390Ml,Fanta 390 ml,4.8,label kemasan,2026-12-12T18:50:35
+unseen_fanta_s1_2.jpg,val,unseen,fanta_390_ml,B,webcam sesi 1,,,Fanta Soft Drink Strawberry 390Ml,Fanta 390 ml,4.8,label kemasan,2026-12-12T18:50:39
+unseen_good_day_s1_1.jpg,val,unseen,good_day_cappuccino_230_ml,D,webcam sesi 1,,,Good Day Coffee Drink Cappuccino 250Ml,Good Day Cappuccino 230 ml,14.62,label kemasan,2026-12-12T18:50:44
+unseen_good_day_s1_2.jpg,val,unseen,good_day_cappuccino_230_ml,D,webcam sesi 1,,,Good Day Coffee Drink Cappuccino 250Ml,Good Day Cappuccino 230 ml,14.62,label kemasan,2026-12-12T18:50:46
+unseen_teh_botol_sosro_s1_1.jpg,val,unseen,teh_botol_original,C,webcam sesi 1,,,Sosro Teh Botol Original 350Ml,Teh Botol Original,7.11,label kemasan,2026-12-12T18:50:51
+unseen_teh_botol_sosro_s1_2.jpg,val,unseen,teh_botol_original,C,webcam sesi 1,,,Sosro Teh Botol Original 350Ml,Teh Botol Original,7.11,label kemasan,2026-12-12T18:50:54
+unseen_isoplus_s1_1.jpg,val,unseen,isoplus,C,webcam sesi 1,,,Isoplus Minuman Isotonik 350Ml,Isoplus,5.71,label kemasan,2026-12-12T18:50:58
+unseen_isoplus_s1_2.jpg,val,unseen,isoplus,C,webcam sesi 1,,,Isoplus Minuman Isotonik 350Ml,Isoplus,5.71,label kemasan,2026-12-12T18:50:59
+unseen_sprite_s2_1.jpg,test,unseen,sprite_250ml,B,webcam sesi 2,,,Sprite Soft Drink 250Ml,Sprite 250ml,4.8,label kemasan,2026-12-12T18:51:44
+unseen_sprite_s2_2.jpg,test,unseen,sprite_250ml,B,webcam sesi 2,,,Sprite Soft Drink 250Ml,Sprite 250ml,4.8,label kemasan,2026-12-12T18:51:45
+unseen_fanta_s2_1.jpg,test,unseen,fanta_390_ml,B,webcam sesi 2,,,Fanta Soft Drink Strawberry 390Ml,Fanta 390 ml,4.8,label kemasan,2026-12-12T18:51:49
+unseen_fanta_s2_2.jpg,test,unseen,fanta_390_ml,B,webcam sesi 2,,,Fanta Soft Drink Strawberry 390Ml,Fanta 390 ml,4.8,label kemasan,2026-12-12T18:51:49
+unseen_good_day_s2_1.jpg,test,unseen,good_day_cappuccino_230_ml,D,webcam sesi 2,,,Good Day Coffee Drink Cappuccino 250Ml,Good Day Cappuccino 230 ml,14.62,label kemasan,2026-12-12T18:51:51
+unseen_good_day_s2_2.jpg,test,unseen,good_day_cappuccino_230_ml,D,webcam sesi 2,,,Good Day Coffee Drink Cappuccino 250Ml,Good Day Cappuccino 230 ml,14.62,label kemasan,2026-12-12T18:51:54
+unseen_teh_botol_sosro_s2_1.jpg,test,unseen,teh_botol_original,C,webcam sesi 2,,,Sosro Teh Botol Original 350Ml,Teh Botol Original,7.11,label kemasan,2026-12-12T18:52:01
+unseen_teh_botol_sosro_s2_2.jpg,test,unseen,teh_botol_original,C,webcam sesi 2,,,Sosro Teh Botol Original 350Ml,Teh Botol Original,7.11,label kemasan,2026-12-12T18:52:01
+unseen_isoplus_s2_1.jpg,test,unseen,isoplus,C,webcam sesi 2,,,Isoplus Minuman Isotonik 350Ml,Isoplus,5.71,label kemasan,2026-12-12T18:52:05
+unseen_isoplus_s2_2.jpg,test,unseen,isoplus,C,webcam sesi 2,,,Isoplus Minuman Isotonik 350Ml,Isoplus,5.71,label kemasan,2026-12-12T18:52:05
+unseen_frestea_teh_apel_web1.jpg,val,unseen,frestea_minuman_teh_apel_350ml,C,Google Images,https://sdupress.usd.ac.id/gambarbarang/1997.jpeg,sdupress.usd.ac.id,Frestea Minuman Teh Apel 350Ml,Frestea Teh Apel,7.43,basis data (belum diverifikasi label),2026-12-12T18:53:50
+unseen_frestea_teh_apel_web2.jpg,val,unseen,frestea_minuman_teh_apel_350ml,C,Google Images,https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXg9ogYn_BaMneGsaSMHbjZHcXT_O6_neGnrPIdID5WDQz1gJ6QYrqpCyc&s=10,encrypted-tbn0.gstatic.com,Frestea Minuman Teh Apel 350Ml,Frestea Teh Apel,7.43,basis data (belum diverifikasi label),2026-12-12T18:54:19
+unseen_frestea_teh_apel_web3.jpg,test,unseen,frestea_minuman_teh_apel_350ml,C,Google Images,https://sdupress.usd.ac.id/gambarbarang/1997.jpeg,sdupress.usd.ac.id,Frestea Minuman Teh Apel 350Ml,Frestea Teh Apel,7.43,basis data (belum diverifikasi label),2026-12-12T18:54:43
+unseen_frestea_teh_apel_web4.jpg,test,unseen,frestea_minuman_teh_apel_350ml,C,Google Images,https://www.static-src.com/wcsstore/Indraprastha/images/catalog/full//92/MTA-2389241/frestea_frestea-apel-minuman-ringan--350-ml-_full03.jpg,www.static-src.com,Frestea Minuman Teh Apel 350Ml,Frestea Teh Apel,7.43,basis data (belum diverifikasi label),2026-12-12T18:55:06
+unseen_nu_green_tea_web1.jpg,val,unseen,nu_green_tea_honey_330ml,C,Google Images,https://kedan.medan.go.id/produk/1699419590_764386444f9e83ddc609.jpeg,kedan.medan.go.id,Nu Green Tea Honey 330Ml,Nu Green Tea,6.67,basis data (belum diverifikasi label),2026-12-12T18:55:58
+unseen_nu_green_tea_web2.jpg,val,unseen,nu_green_tea_honey_330ml,C,Google Images,https://alhakimhalalmart.com/wp-content/uploads/2024/04/Messenger_creation_7FAD3081-220F-4C40-8DE2-02BCABD80670_1-scaled.jpeg,alhakimhalalmart.com,Nu Green Tea Honey 330Ml,Nu Green Tea,6.67,basis data (belum diverifikasi label),2026-12-12T18:56:18
+unseen_nu_green_tea_web3.jpg,test,unseen,nu_green_tea_honey_330ml,C,Google Images,https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPewaehRc00QR9MjaH5H1fS8h47-Kqoaha1TNf5WFPcpOEyT055aq_Rj2s&s=10,encrypted-tbn0.gstatic.com,Nu Green Tea Honey 330Ml,Nu Green Tea,6.67,basis data (belum diverifikasi label),2026-12-12T18:56:33
+unseen_nu_green_tea_web4.jpg,test,unseen,nu_green_tea_honey_330ml,C,Google Images,https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTA_nG7ZZYPpLl1Rcvufevv0Cr8sqKrBq5dKmPMSoTZikglIofV4nMDsP6j&s=10,encrypted-tbn0.gstatic.com,Nu Green Tea Honey 330Ml,Nu Green Tea,6.67,basis data (belum diverifikasi label),2026-12-12T18:56:59
+unseen_ichi_ocha_web1.jpg,val,unseen,ichi_ocha_minuman_teh_melati_350ml,C,Google Images,https://www.static-src.com/wcsstore/Indraprastha/images/catalog/full/catalog-image/102/MTA-184564137/br-m036969-04621_full01-6f236c92.webp,www.static-src.com,Ichi Ocha Minuman Teh Melati 350Ml,Ichi Ocha,6.57,basis data (belum diverifikasi label),2026-12-12T18:57:26
+unseen_ichi_ocha_web2.jpg,val,unseen,ichi_ocha_minuman_teh_melati_350ml,C,Google Images,https://www.static-src.com/wcsstore/Indraprastha/images/catalog/full/catalog-image/102/MTA-184626219/ichi-ocha_teh-ichi-ocha-350ml_full03.webp,www.static-src.com,Ichi Ocha Minuman Teh Melati 350Ml,Ichi Ocha,6.57,basis data (belum diverifikasi label),2026-12-12T18:57:42
+unseen_ichi_ocha_web3.jpg,test,unseen,ichi_ocha_minuman_teh_melati_350ml,C,Google Images,https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS04j62HzHpz4Z8r1CyG0kjP1mX282KMsjbQekvsYaUFiHowZELIAfg_W0&s=10,encrypted-tbn0.gstatic.com,Ichi Ocha Minuman Teh Melati 350Ml,Ichi Ocha,6.57,basis data (belum diverifikasi label),2026-12-12T18:58:20
+unseen_ichi_ocha_web4.jpg,test,unseen,ichi_ocha_minuman_teh_melati_350ml,C,Google Images,https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJOW41QKqgV_NpDvqrg7gRd9AjdduxP-EdterojT9420LuGOrfR3qfcL0&s=10,encrypted-tbn0.gstatic.com,Ichi Ocha Minuman Teh Melati 350Ml,Ichi Ocha,6.57,basis data (belum diverifikasi label),2026-12-12T18:58:35
+absent_larutan_cap_kaki_tiga_web1.jpg,val,absent,,,Google Images,https://d2qjkwm11akmwu.cloudfront.net/products/24932_17-10-2019_11-26-21-1665781852.webp,d2qjkwm11akmwu.cloudfront.net,,Larutan Cap Kaki Tiga,,,2026-12-12T18:58:56
+absent_larutan_cap_kaki_tiga_web2.jpg,val,absent,,,Google Images,https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRoOddBpxDs175qRQx-cwX84-g7vQz-PFzJkjujSwc2Bi472sS99BNqVeON&s=10,encrypted-tbn0.gstatic.com,,Larutan Cap Kaki Tiga,,,2026-12-12T18:59:06
+absent_larutan_cap_kaki_tiga_web3.jpg,test,absent,,,Google Images,https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMBZR1Ed9Vq9BgzveKe8QA7YagsGtuUv1CfIAYNwT-1sswux7S5123qYtv&s=10,encrypted-tbn0.gstatic.com,,Larutan Cap Kaki Tiga,,,2026-12-12T18:59:22
+absent_larutan_cap_kaki_tiga_web4.jpg,test,absent,,,Google Images,https://asbajayaberkah.com/wp-content/uploads/2026/08/WhatsApp-Image-2026-08-28-at-18.54.29.jpeg,asbajayaberkah.com,,Larutan Cap Kaki Tiga,,,2026-12-12T18:59:43
+absent_buavita_web1.jpg,val,absent,,,Google Images,https://d1d8o7q9jg8pjk.cloudfront.net/p/lg_6a2b1a8d42ac7.jpg,d1d8o7q9jg8pjk.cloudfront.net,,Buavita,,,2026-12-12T19:00:10
+absent_buavita_web2.jpg,val,absent,,,Google Images,https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSmtX8fU5YhacanrQixh92OvpVyQTdGQxhfskE0zLh7Yw&s=10,encrypted-tbn0.gstatic.com,,Buavita,,,2026-12-12T19:00:21
+absent_buavita_web3.jpg,test,absent,,,Google Images,https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-uJpz-8RFIAZhyhSdd2P8ZffJSwHzGGzVvyAyCJ-yJY6j47B4QfQJwERR&s=10,encrypted-tbn0.gstatic.com,,Buavita,,,2026-12-12T19:00:41
+absent_buavita_web4.jpg,test,absent,,,Google Images,https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT5QpYJwVyQc-JJyxw8D-f9fwM8xyFHd8Yi-8BUZcQ0xm8NCx3_AqKw60E&s=10,encrypted-tbn0.gstatic.com,,Buavita,,,2026-12-12T19:00:56
+absent_cimory_yogurt_drink_web1.jpg,val,absent,,,Google Images,https://d3bbrrd0qs69m4.cloudfront.net/images/product/large/apotek_online_k24klik_20201224091315359225_CIMORY-YOGURT-BLUEBERRY-2.jpg,d3bbrrd0qs69m4.cloudfront.net,,Cimory Yogurt Drink,,,2026-12-12T19:01:46
+absent_cimory_yogurt_drink_web2.jpg,val,absent,,,Google Images,https://image-asset.parto.id/i/3n/a65720e221464223f1cec45a9b387c9e.jpg,image-asset.parto.id,,Cimory Yogurt Drink,,,2026-12-12T19:02:01
+absent_cimory_yogurt_drink_web3.jpg,test,absent,,,Google Images,https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSouAzEv6tCcu633b992UNUwsr-7yndS6y1RMTVaUqmff63hTU-WSA6V9A&s=10,encrypted-tbn0.gstatic.com,,Cimory Yogurt Drink,,,2026-12-12T19:02:19
+absent_cimory_yogurt_drink_web4.jpg,test,absent,,,Google Images,https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT0OQJ_Kdil2_6V8kze0jxcT9f5k3ccKOq5Wj-_s-24WJW3EVQd49kyvhk&s=10,encrypted-tbn0.gstatic.com,,Cimory Yogurt Drink,,,2026-12-12T19:02:32
+absent_teh_rio_web1.jpg,val,absent,,,Google Images,https://cdn.bormadago.com/media/images/derived/2026/11/51313-large.webp,cdn.bormadago.com,,Teh Rio,,,2026-12-12T19:02:55
+absent_teh_rio_web2.jpg,val,absent,,,Google Images,https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSI7qJB0W2VEE_gpECATzfQ9D1Y_7lLI4uPnJe-ssCQMA&s,encrypted-tbn0.gstatic.com,,Teh Rio,,,2026-12-12T19:03:19
+absent_teh_rio_web3.jpg,test,absent,,,Google Images,https://i.pinimg.com/736x/c7/18/9d/c7189d35aed957b40e562bb95fa42b50.jpg,i.pinimg.com,,Teh Rio,,,2026-12-12T19:03:34
+absent_teh_rio_web4.jpg,test,absent,,,Google Images,https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTEvOIkl_ctd6nRpM7XcYxsbqN5zTZNok-JXz-6HHqRONzN37i_0eyFPgc2&s=10,encrypted-tbn0.gstatic.com,,Teh Rio,,,2026-12-12T19:03:49
+absent_mountea_web1.jpg,val,absent,,,Google Images,https://down-id.img.susercontent.com/file/id-11134207-7rbk8-m8ju1o3l8ljfaa,down-id.img.susercontent.com,,Mountea,,,2026-12-12T19:04:21
+absent_mountea_web2.jpg,val,absent,,,Google Images,https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGC2kCFLEsem9Ia2RqJkXIrIIgtS0-39lnIYc31PTrfvKxgD_mDTpfAh5Y&s=10,encrypted-tbn0.gstatic.com,,Mountea,,,2026-12-12T19:04:30
+absent_mountea_web3.jpg,test,absent,,,Google Images,https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHEUL6uRe3bNYvdfaxJGZBAFwgt51QNw4EqSthx2Wu3x59PEfJ7bYWxhA&s=10,encrypted-tbn0.gstatic.com,,Mountea,,,2026-12-12T19:04:50
+absent_mountea_web4.jpg,test,absent,,,Google Images,https://i.pinimg.com/736x/41/04/ef/4104ef547f5d424a6d894e3c606b9780.jpg,i.pinimg.com,,Mountea,,,2026-12-12T19:05:17
+absent_yakult_web1.jpg,val,absent,,,Google Images,https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Yakult_drink.jpg/250px-Yakult_drink.jpg?utm_source=id.wikipedia.org&utm_campaign=parser&utm_content=thumbnail,thumb.wikimedia.org,,Yakult,,,2026-12-12T19:05:37
+absent_yakult_web2.jpg,val,absent,,,Google Images,https://images.alodokter.com/dk0z4ums3/image/upload/v1709014802/attached_image/yakult.jpg,images.alodokter.com,,Yakult,,,2026-12-12T19:05:55
+absent_yakult_web3.jpg,test,absent,,,Google Images,https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSosXC6YTR22D5YKc8Oyya0du2BIGuXIa_w9W8Nsnha7w&s=10,encrypted-tbn0.gstatic.com,,Yakult,,,2026-12-12T19:06:06
+absent_yakult_web4.jpg,test,absent,,,Google Images,https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQnORwSsetQMWb1pkn_u-zJpCVyEzqJ7pH-ff8kdyDvZw&s=10,encrypted-tbn0.gstatic.com,,Yakult,,,2026-12-12T19:06:18
+absent_ale_ale_web1.jpg,val,absent,,,Google Images,https://d1d8o7q9jg8pjk.cloudfront.net/p/lg_626014159e106.jpeg,d1d8o7q9jg8pjk.cloudfront.net,,Ale-Ale,,,2026-12-12T19:28:11
+absent_ale_ale_web2.jpg,val,absent,,,Google Images,https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSb0_ia_n58N5Z9Ca1EFALOAuK_EbMaT7wqu3sS_gRHhuGTMKeKodUvdlFs&s=10,encrypted-tbn0.gstatic.com,,Ale-Ale,,,2026-12-12T19:28:23
+absent_ale_ale_web3.jpg,test,absent,,,Google Images,https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSsWGRiWMqnQwKu9PRaeMlb8RJ70ZahpImbVYDN1MLvTMB4HMMGi0JNS5k&s=10,encrypted-tbn0.gstatic.com,,Ale-Ale,,,2026-12-12T19:28:36
+absent_ale_ale_web4.jpg,test,absent,,,Google Images,https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT0McnbTO_w5FzzfquMvM0eCOiTMHY_h_B9sUdHmOUHhdXLAxplONrV4Sg&s=10,encrypted-tbn0.gstatic.com,,Ale-Ale,,,2026-12-12T19:29:18
+absent_okky_jelly_drink_web1.jpg,val,absent,,,Google Images,https://yoline.co.id/media/products/ProductFotoproduk_6rN9Hce.jpg,yoline.co.id,,Okky Jelly Drink,,,2026-12-12T19:29:47
+absent_okky_jelly_drink_web2.jpg,val,absent,,,Google Images,https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR_EhXmnjNyceknZOd_RhhlBvXJ11fAd6GbVj451SsaSNOcgzKwUY4FHzo&s=10,encrypted-tbn0.gstatic.com,,Okky Jelly Drink,,,2026-12-12T19:29:59
+absent_okky_jelly_drink_web3.jpg,test,absent,,,Google Images,https://i.ytimg.com/vi/xjsv3ULoQPo/sddefault.jpg,i.ytimg.com,,Okky Jelly Drink,,,2026-12-12T19:30:27
+absent_okky_jelly_drink_web4.jpg,test,absent,,,Google Images,https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-DXedGNdfeAzTooGBXdsaEiM_-asi1IcS-Eq3St9fWycf-biAFqvckA&s=10,encrypted-tbn0.gstatic.com,,Okky Jelly Drink,,,2026-12-12T19:30:38
